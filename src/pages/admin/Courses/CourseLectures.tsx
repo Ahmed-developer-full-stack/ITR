@@ -46,7 +46,7 @@ const CourseLectures = () => {
         try {
             setLoading(true);
             const res = await fetch(
-                `${BASE_API}/Lecture/GetAllLecture`,
+                `${BASE_API}/Lecture/GetAllLecturesForCourse?CourseId=${courseId}`,
                 {
                     headers: {
                         Authorization: `Bearer ${localStorage.getItem("adminToken")}`,
